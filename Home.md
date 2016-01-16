@@ -1,0 +1,3 @@
+Como Faço pra conseguir o arquivo...
+br.com.phdss.Util;
+pois o mesmo esta faltando no git
